@@ -10,10 +10,11 @@
     "project_license_version": "default",
     "project_license_name": "Creative Commons Attributions-SharedAlike",
     "project_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "project_copyright_year": "2026",
+    "__project_copyright_year": "{% now 'utc', '%Y' %}",
     "project_copyright_holder_identity": "林博仁(Buo-ren Lin) <buo.ren.lin@gmail.com>",
     "project_license_spdx_identifier": "CC-BY-SA-4.0+",
     "_jinja2_env_vars": {
         "comment_start_string": "{##########DISABLED#########"
-    }
+    },
+    "_extensions": ["cookiecutter.extensions.TimeExtension"]
 }

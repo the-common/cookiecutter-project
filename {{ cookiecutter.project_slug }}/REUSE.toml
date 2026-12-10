@@ -16,5 +16,5 @@ path = [
     "*.README.md",
     "**/README.md"
 ]
-SPDX-FileCopyrightText = '{{ cookiecutter.project_copyright_year}} {{ cookiecutter.project_copyright_holder_identity }}'
+SPDX-FileCopyrightText = '{{ cookiecutter.__project_copyright_year}} {{ cookiecutter.project_copyright_holder_identity }}'
 SPDX-License-Identifier = '{{ cookiecutter.project_license_spdx_identifier }}'
