@@ -16,5 +16,20 @@
     "_jinja2_env_vars": {
         "comment_start_string": "{##########DISABLED#########"
     },
-    "_extensions": ["cookiecutter.extensions.TimeExtension"]
+    "_extensions": ["cookiecutter.extensions.TimeExtension"],
+    "__prompts__": {
+        "project_name": "Please enter the project's display name",
+        "project_slug": "Please enter the project's identifier(part of the URL)",
+        "project_summary": "Please enter a brief description of the project",
+        "project_tags": "Please enter the project's tags (comma-separated)",
+        "author": "Please enter the author's name",
+        "gitlab_username": "Please enter the GitLab username",
+        "gitlab_repo_owner": "Please enter the GitLab repository owner's identifier",
+        "github_repo_owner": "Please enter the GitHub repository owner's identifier",
+        "project_license_version": "Please enter the project's main copyright license's version",
+        "project_license_name": "Please enter the project's main copyright license's name",
+        "project_license_url": "Please enter the project's main copyright license's URL",
+        "project_copyright_holder_identity": "Please enter the project's main copyright holder's identity",
+        "project_license_spdx_identifier": "Please enter the project's main copyright license's SPDX identifier"
+    }
 }
