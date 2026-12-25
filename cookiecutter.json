@@ -10,7 +10,9 @@
     "project_license_name": "Creative Commons Attributions-SharedAlike",
     "project_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "__project_copyright_year": "{% now 'utc', '%Y' %}",
-    "project_copyright_holder_identity": "林博仁(Buo-ren Lin) <buo.ren.lin@gmail.com>",
+    "project_copyright_holder_name": "林博仁(Buo-ren Lin)",
+    "project_copyright_holder_contact": "buo.ren.lin@gmail.com",
+    "__project_copyright_holder_identity": "{{ cookiecutter.project_copyright_holder_name }} <{{ cookiecutter.project_copyright_holder_contact }}>",
     "project_license_spdx_identifier": "CC-BY-SA-4.0+",
     "_jinja2_env_vars": {
         "comment_start_string": "{##########DISABLED#########"
@@ -27,7 +29,8 @@
         "project_license_version": "Please enter the project's main copyright license's version",
         "project_license_name": "Please enter the project's main copyright license's name",
         "project_license_url": "Please enter the project's main copyright license's URL",
-        "project_copyright_holder_identity": "Please enter the project's main copyright holder's identity",
+        "project_copyright_holder_name": "Please enter the project's main copyright holder's display name",
+        "project_copyright_holder_contact": "Please enter the project's main copyright holder's contact e-mail address/URL/URI",
         "project_license_spdx_identifier": "Please enter the project's main copyright license's SPDX identifier"
     }
 }
